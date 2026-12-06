@@ -1,0 +1,49 @@
+-J-Duser.language=
+-J-Duser.country=
+@options
+@packages
+@argfile
+--no-fonts
+-encoding
+'UTF-8'
+-protected
+--release
+26
+-sourcepath
+'C:/Users/Luis Ernesto Vargas/Documents/NetBeansProjects/Tarea4.1_GUI/src/main/java'
+-author
+-bottom
+'Copyright &#169; 2026. All rights reserved.'
+-charset
+'UTF-8'
+-d
+'C:/Users/Luis Ernesto Vargas/Documents/NetBeansProjects/Tarea4.1_GUI/target/reports/apidocs'
+-docencoding
+'UTF-8'
+-doctitle
+'Tarea4.1_GUI 1.0-SNAPSHOT API'
+-use
+-version
+-windowtitle
+'Tarea4.1_GUI 1.0-SNAPSHOT API'
+com.mycompany.tarea4._gui
+principal
+'C:/Users/Luis Ernesto Vargas/Documents/NetBeansProjects/Tarea4.1_GUI/src/main/java/InterfazParticipante.java'
+C:\Users\Luis Ernesto Vargas\Documents\NetBeansProjects\Tarea4.1_GUI\src\main\java\InterfazParticipante.form = 1796530609606
+C:\Users\Luis Ernesto Vargas\Documents\NetBeansProjects\Tarea4.1_GUI\src\main\java\InterfazParticipante.java = 1796530609638
+C:\Users\Luis Ernesto Vargas\Documents\NetBeansProjects\Tarea4.1_GUI\src\main\java = 1796528474560
+C:\Users\Luis Ernesto Vargas\Documents\NetBeansProjects\Tarea4.1_GUI\target\reports\apidocs\allclasses-index.html = 1796535245999
+C:\Users\Luis Ernesto Vargas\Documents\NetBeansProjects\Tarea4.1_GUI\target\reports\apidocs\allpackages-index.html = 1796535246004
+C:\Users\Luis Ernesto Vargas\Documents\NetBeansProjects\Tarea4.1_GUI\target\reports\apidocs\element-list = 1796535245868
+C:\Users\Luis Ernesto Vargas\Documents\NetBeansProjects\Tarea4.1_GUI\target\reports\apidocs\help-doc.html = 1796535246039
+C:\Users\Luis Ernesto Vargas\Documents\NetBeansProjects\Tarea4.1_GUI\target\reports\apidocs\index-all.html = 1796535246026
+C:\Users\Luis Ernesto Vargas\Documents\NetBeansProjects\Tarea4.1_GUI\target\reports\apidocs\index.html = 1796535245983
+C:\Users\Luis Ernesto Vargas\Documents\NetBeansProjects\Tarea4.1_GUI\target\reports\apidocs\member-search-index.js = 1796535246013
+C:\Users\Luis Ernesto Vargas\Documents\NetBeansProjects\Tarea4.1_GUI\target\reports\apidocs\module-search-index.js = 1796535246006
+C:\Users\Luis Ernesto Vargas\Documents\NetBeansProjects\Tarea4.1_GUI\target\reports\apidocs\overview-summary.html = 1796535246033
+C:\Users\Luis Ernesto Vargas\Documents\NetBeansProjects\Tarea4.1_GUI\target\reports\apidocs\overview-tree.html = 1796535245979
+C:\Users\Luis Ernesto Vargas\Documents\NetBeansProjects\Tarea4.1_GUI\target\reports\apidocs\package-search-index.js = 1796535246008
+C:\Users\Luis Ernesto Vargas\Documents\NetBeansProjects\Tarea4.1_GUI\target\reports\apidocs\search.html = 1796535246030
+C:\Users\Luis Ernesto Vargas\Documents\NetBeansProjects\Tarea4.1_GUI\target\reports\apidocs\serialized-form.html = 1796535245937
+C:\Users\Luis Ernesto Vargas\Documents\NetBeansProjects\Tarea4.1_GUI\target\reports\apidocs\tag-search-index.js = 1796535246015
+C:\Users\Luis Ernesto Vargas\Documents\NetBeansProjects\Tarea4.1_GUI\target\reports\apidocs\type-search-index.js = 1796535246011
