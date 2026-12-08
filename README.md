@@ -12,6 +12,11 @@ Aplicación de escritorio desarrollada en **Java (Swing)** dentro de **Apache Ne
 * Separación de la lógica de datos mediante la clase `ProcesarDatos`.
 
 ---
+## Capturas de pantalla
+
+![Captura 1](capturas/Screenshot%202026-12-06%20001952.png)
+
+![Captura 2](capturas/Screenshot%202026-12-08%20154336.png)
 
 ## Estructura del proyecto
 
